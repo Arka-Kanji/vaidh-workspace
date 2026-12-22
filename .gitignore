@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/.master.key
+data/vaidh.sqlite
+data/vaidh.sqlite-wal
+data/vaidh.sqlite-shm
+data/encrypted_files/*.enc

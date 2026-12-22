@@ -1,0 +1,6 @@
+{
+  "name": "Vaidh Workspace",
+  "description": "Collaborative legal workspace with firm/case isolation, evidence-linked editing, real-time sync with offline recovery, Git-style three-way merging, and reviewed AI proposals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
